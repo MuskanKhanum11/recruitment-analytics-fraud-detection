@@ -15,3 +15,6 @@ __pycache__/
 .DS_Store
 node_modules/
 *.pyc
+dist/
+*.zip
+.vscode/
